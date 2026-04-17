@@ -10,17 +10,17 @@
 
 원하시는 가이드의 링크를 클릭하면 상세 페이지로 이동합니다.
 
-1. 📁 **[[[폴더](https://github.com/dongkkase/ComicZIP_Optimizer/wiki/Folder)]]**
+1. 📁 **[[[폴더](https://github.com/dongkkase/ComicZIP_Optimizer/wiki/%ED%8F%B4%EB%8D%94)]]**
    * 메타데이터 유무 확인 및 작업 대상 선별 가이드
-1. 🧹 **[[[압축 파일 구조 정리(평탄화)](https://github.com/dongkkase/ComicZIP_Optimizer/wiki/Organizer)]]**
+1. 🧹 **[[[압축 파일 구조 정리(평탄화)](https://github.com/dongkkase/ComicZIP_Optimizer/wiki/%EC%95%95%EC%B6%95-%ED%8C%8C%EC%9D%BC-%EA%B5%AC%EC%A1%B0-%EC%A0%95%EB%A6%AC(%ED%8F%89%ED%83%84%ED%99%94))]]**
    * 하위 폴더 제거 및 구조 최적화 가이드
-1. 🏷️ **[[[내부 파일명 변경](https://github.com/dongkkase/ComicZIP_Optimizer/wiki/Renamer)]]**
+1. 🏷️ **[[[내부 파일명 변경](https://github.com/dongkkase/ComicZIP_Optimizer/wiki/%EB%82%B4%EB%B6%80-%ED%8C%8C%EC%9D%BC%EB%AA%85-%EB%B3%80%EA%B2%BD)]]**
    * 이미지 파일명 일괄 넘버링 및 패턴 설정 가이드
-1. 📚 **[[[메타데이터 관리](https://github.com/dongkkase/ComicZIP_Optimizer/wiki/Metadata)]]**
+1. 📚 **[[[메타데이터 관리](https://github.com/dongkkase/ComicZIP_Optimizer/wiki/%EB%A9%94%ED%83%80%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B4%80%EB%A6%AC)]]**
    * API 검색 및 ComicInfo.xml 일괄 적용 가이드
-1. ⚙️ **[[[환경 설정](https://github.com/dongkkase/ComicZIP_Optimizer/wiki/Settings)]]**
+1. ⚙️ **[[[환경 설정](https://github.com/dongkkase/ComicZIP_Optimizer/wiki/%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)]]**
    * 다중 스레드, WebP 변환, 검색 API Key 세팅 가이드
-1. ⌨️ **[[[부록: 단축키 및 편의 기능](https://github.com/dongkkase/ComicZIP_Optimizer/wiki/Appendix-Shortcuts)]]**
+1. ⌨️ **[[[부록: 단축키 및 편의 기능](https://github.com/dongkkase/ComicZIP_Optimizer/wiki/%EB%8B%A8%EC%B6%95%ED%82%A4-%EB%B0%8F-%ED%8E%B8%EC%9D%98-%EA%B8%B0%EB%8A%A5)]]**
    * 작업 속도를 높여주는 단축키 및 UI 팁 모음
 
 ---
